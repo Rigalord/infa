@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Русанівка — Київська Венеція</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background-color: #f0f5f7;
+        color: #1f2d33;
+        line-height: 1.65;
+      }
+
+      header {
+        background: linear-gradient(135deg, #1b4965, #2c7da0);
+        color: #ffffff;
+        padding: 4.5rem 1.5rem;
+        text-align: center;
+      }
+
+      .badge {
+        display: inline-block;
+        background: rgba(255, 255, 255, 0.16);
+        padding: 0.35rem 0.9rem;
+        border-radius: 20px;
+        font-size: 0.85rem;
+        letter-spacing: 0.5px;
+        margin-bottom: 1rem;
+      }
+
+      header h1 {
+        font-size: 2.75rem;
+        margin-bottom: 0.75rem;
+      }
+
+      header p {
+        font-size: 1.15rem;
+        max-width: 660px;
+        margin: 0 auto 1.75rem;
+        opacity: 0.94;
+      }
+
+      nav a {
+        display: inline-block;
+        color: #ffffff;
+        text-decoration: none;
+        margin: 0.25rem 0.5rem;
+        padding: 0.45rem 1.1rem;
+        border: 1px solid rgba(255, 255, 255, 0.45);
+        border-radius: 22px;
+        font-size: 0.95rem;
+        transition: background 0.2s;
+      }
+
+      nav a:hover {
+        background: rgba(255, 255, 255, 0.2);
+      }
+
+      .container {
+        max-width: 980px;
+        margin: 2.75rem auto;
+        padding: 0 1.25rem;
+      }
+
+      .section-title {
+        font-size: 1.8rem;
+        color: #1b4965;
+        margin-bottom: 1.25rem;
+        text-align: center;
+      }
+
+      .intro-card {
+        background: #ffffff;
+        padding: 2.1rem;
+        border-radius: 16px;
+        box-shadow: 0 6px 20px rgba(27, 73, 101, 0.07);
+        margin-bottom: 2.75rem;
+      }
+
+      .intro-card p + p {
+        margin-top: 1rem;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+        gap: 1.5rem;
+        margin-bottom: 2.75rem;
+      }
+
+      .card {
+        background: #ffffff;
+        border-radius: 16px;
+        padding: 1.75rem;
+        box-shadow: 0 6px 20px rgba(27, 73, 101, 0.07);
+        transition: transform 0.2s;
+      }
+
+      .card:hover {
+        transform: translateY(-4px);
+      }
+
+      .card-icon {
+        font-size: 2rem;
+        margin-bottom: 0.7rem;
+      }
+
+      .card h3 {
+        color: #1b4965;
+        margin-bottom: 0.5rem;
+        font-size: 1.25rem;
+      }
+
+      .card p {
+        color: #485b63;
+        font-size: 0.97rem;
+      }
+
+      .facts-box {
+        background: #ffffff;
+        border-radius: 16px;
+        padding: 2rem;
+        box-shadow: 0 6px 20px rgba(27, 73, 101, 0.07);
+      }
+
+      .facts-list {
+        list-style: none;
+      }
+
+      .facts-list li {
+        padding: 0.8rem 0;
+        border-bottom: 1px solid #e4eef2;
+      }
+
+      .facts-list li:last-child {
+        border-bottom: none;
+      }
+
+      footer {
+        text-align: center;
+        padding: 2rem 1rem;
+        color: #627882;
+        font-size: 0.92rem;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="badge">Дніпровський район • Київ</div>
+      <h1>Русанівка</h1>
+      <p>Унікальний житловий масив на штучному острові, оточений водою Дніпра та Русанівського каналу, який кияни називають «Київською Венецією».</p>
+      <nav>
+        <a href="#about">Про район</a>
+        <a href="#places">Що тут знайти</a>
+        <a href="#facts">Особливості та факти</a>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section id="about" class="intro-card">
+        <h2 class="section-title">Що це за район?</h2>
+
+        <p>
+          <strong>Русанівка</strong> — це один із найзеленіших і найзатишніших житлових масивів лівого берега Києва.
+          Його почали будувати у 1960-х роках на намивному піщаному острові, повністю відділивши від решти лівобережжя штучним обвідним каналом.
+        </p>
+        <p>
+          Завдяки цьому Русанівка має власний мікроклімат і особливий ритм життя: тут немає транзитного транспорту,
+          майже з будь-якої точки за кілька хвилин можна вийти до води, а сам острів з'єднаний із «великою землею» п'ятьма мостами.
+        </p>
+      </section>
+
+      <section id="places">
+        <h2 class="section-title">Що тут можна знайти</h2>
+        <div class="grid">
+          <div class="card">
+            <div class="card-icon">🌊</div>
+            <h3>Русанівська набережна</h3>
+            <p>Доглянута прогулянкова зона вздовж Дніпра з велодоріжками, лавками, зеленими алеями та краєвидом на Києво-Печерську лавру й правий берег.</p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon">⛲</div>
+            <h3>Світломузичні фонтани</h3>
+            <p>Візитівка району просто в акваторії Русанівського каналу — у теплу пору року ввечері тут влаштовують водно-світлові шоу з музикою.</p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon">🌳</div>
+            <h3>Бульвар Ігоря Шамо та парки</h3>
+            <p>Зелений бульвар у центрі острова, сквери вздовж каналу, дитячі й спортивні майданчики, місця для пробіжок та відпочинку біля води.</p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon">☕</div>
+            <h3>Кав'ярні та гастро-локації</h3>
+            <p>На Русанівській набережній і бульварі розташовані десятки затишних кав'ярень, пекарень, сімейних ресторанів і закладів із літніми терасами.</p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon">🎓</div>
+            <h3>Освіта та культура</h3>
+            <p>На острові працюють школи, ліцеї, дитячі садки, бібліотеки та культурний кластер «Краків» — оновлений кінотеатр і мистецький простір.</p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon">🌉</div>
+            <h3>Зручна логістика</h3>
+            <p>Піша доступність до станції метро «Лівобережна», швидкий виїзд на міст Патона та зручне сполучення з центром і лівим берегом.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="facts" class="facts-box">
+        <h2 class="section-title">Чим особлива Русанівка</h2>
+        <ul class="facts-list">
+          <li><strong>Острівний формат:</strong> один із перших у світі масивів, зведених повністю на намивних ґрунтах із замкненим водним контуром.</li>
+          <li><strong>Атмосфера спокою:</strong> через острів не проходять великі магістралі, тому в дворах і на бульварах тихо й багато зелені.</li>
+          <li><strong>Спорт на свіжому повітрі:</strong> популярне місце для бігунів, велосипедистів, сапбордистів і рибалок уздовж каналу та Дніпра.</li>
+          <li><strong>Скульптури та арт-об'єкти:</strong> на набережній та алеях можна зустріти незвичні міські скульптури й затишні фотозони.</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      Пробний сайт на Python та Flask • Путівник по Русанівці, Київ
+    </footer>
+  </body>
+</html>
